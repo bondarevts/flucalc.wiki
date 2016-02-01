@@ -10,10 +10,17 @@ To estimate the value of <img src="http://mathurl.com/hg6fqod.png"> we use these
 
 <img src="http://mathurl.com/h47f6pb.png">
 
-Normalize  
+Normalize <img src="http://mathurl.com/gob27xp.png"> for selective media:
 
-<img src=".png">
-<img src=".png">
-<img src=".png">
+<img src="http://mathurl.com/jcd7mko.png">
+
+<img src="http://mathurl.com/zjagdqf.png">
+
+Confidence intervals estimation:
+
+
+
+
+
 <img src=".png">
 <img src=".png">
